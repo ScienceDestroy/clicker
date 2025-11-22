@@ -1,0 +1,84 @@
+.panel {
+  width: 100%;
+  border-top: 1px solid var(--button-secondary-border);
+  margin-top: 24px;
+  padding-top: 24px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.levelBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--button-secondary-hover);
+  border: 1px solid var(--button-secondary-border);
+  font-size: 13px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.card {
+  border: 1px solid var(--button-secondary-border);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--foreground);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.emoji {
+  font-size: 18px;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.desc {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.progress {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--button-secondary-border);
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #7c3aed, #06b6d4);
+}
+
+.locked {
+  opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
